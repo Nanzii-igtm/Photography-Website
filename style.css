@@ -17,7 +17,6 @@ header{
     display: flex;
     gap: 450px;
     font-weight: bolder;
-    font-display: fallback;
     }
 
 header a{
