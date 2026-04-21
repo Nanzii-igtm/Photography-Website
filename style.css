@@ -13,9 +13,11 @@ header{
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
     padding: 24px 0;
     text-align: center;
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-family: cursive;
     display: flex;
     gap: 450px;
+    font-weight: bolder;
+    font-display: fallback;
     }
 
 header a{
