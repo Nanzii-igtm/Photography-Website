@@ -14,7 +14,9 @@ header{
     padding: 24px 0;
     text-align: center;
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-}
+    display: flex;
+    gap: 450px;
+    }
 
 header a{
     text-decoration: none;
@@ -45,7 +47,7 @@ nav a{
     text-decoration: underline;
 }
 
-.logo {
+.girl{
     width: 700px;
     height: 700px;
     display: block;
@@ -117,3 +119,11 @@ form button:hover {
 form button:active {
     background-color: #004085;
 }
+
+.logo{
+    display: block;
+    height: 130px;
+    width: 150px;
+    border-radius: 50%;
+    margin-left: 10px;
+    }
