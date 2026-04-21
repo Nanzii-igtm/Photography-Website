@@ -127,3 +127,10 @@ form button:active {
     border-radius: 50%;
     margin-left: 10px;
     }
+
+.end{
+margin: auto;
+background-color: darkslategray;
+text-align: center;
+font-size: 30px;
+}
